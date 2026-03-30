@@ -1,0 +1,1324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jomarie Anicete Cabral | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  
+<style>
+  
+        :root {
+    --primary-green: #357a00;
+    --dark-bg: #000000;
+    --card-bg: #034103;
+}
+@font-face {
+    font-family: 'Luciole'; /* pangalan na gagamitin mo sa CSS */
+    src: url('fonts/Luciole-Regular.ttf') format('truetype'); /* path ng font file */
+    font-weight: normal; /* regular weight */
+}
+
+@font-face {
+    font-family: 'Luciole';
+    src: url('fonts/Luciole-Bold.ttf') format('truetype'); /* kung meron bold file */
+    font-weight: 800; /* bold weight */
+}
+
+body {
+    background-color: #000c00;
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+    scroll-behavior: smooth;
+}
+
+/*------------------------------------------------------------------------------------------*/
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    font-family: 'Tahoma', sans-serif; 
+    font-weight: bold;                 
+    background-color: rgb(0, 2, 0);
+    border-bottom: 1px solid #000000;
+}
+.nav-link {
+    color: #055502 !important;
+    transition: 0.3s;
+}
+.nav-link:hover {
+    color: var(--primary-green) !important;
+}
+
+/*------------------------------------------------------------------------------------------*/
+/* Buttons */
+.btn-hire {
+    background: linear-gradient(145deg, #58cc02, #3d8c02);
+    border: none;
+    color: #000;
+    font-weight: bold;
+    border-radius: 8px;
+    padding: 10px 25px;
+}
+.btn-outline-custom {
+    border: 2px solid var(--primary-green);
+    color: var(--primary-green);
+    border-radius: 8px;
+    padding: 10px 25px;
+}
+.btn-outline-custom:hover{
+    border-color: var(--primary-green);
+    transform: translateY(-5px);
+}
+
+/*------------------------------------------------------------------------------------------*/
+/* Hero */
+.hero-section {
+    font-family: 'Tahoma', sans-serif; 
+    min-height: 100vh;
+    display: flex;
+    font-size: 50px;
+    align-items: center;
+    background: radial-gradient(circle top left, rgba(48, 105, 1, 0.918), transparent 80px);
+}
+.hero-section h1 {
+    font-size: 3rem;
+    line-height: 1.2;
+}
+.hero-section h3 {
+  font-family: 'Luciole', sans-serif;
+  font-weight: 800;
+}
+.hero-name {
+  font-family: 'Luciole', sans-serif;
+  font-weight: 800;
+}
+
+.highlight-green {
+    color: var(--primary-green);
+}
+.hero-section .btn-hire:hover {
+    border-color: var(--primary-green);
+    transform: translateY(-5px);
+}
+.hero-section .hero-name {
+  font-family: 'Luciole', 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  font-weight: 800;
+  font-size: 4rem; 
+  line-height: 1.2; 
+}
+@media (width: 800px) {
+  .hero-section h1 {
+    font-size: 3rem;
+  }
+}
+.hero-img {
+    position: absolute;
+    top: 50px;   
+    right: 100px; 
+}
+.designer-title {
+    font-family: 'Luciole', sans-serif;
+    font-weight: 800;       
+    font-size: 2.3rem;
+    color: #01d10869;          
+    text-align: left;
+    letter-spacing: 1px;   
+    text-shadow: 1px 1px 3px #033d01; 
+}
+#changing-text {
+    font-family: 'Luciole', sans-serif;
+    font-weight: 800;
+    color: var(--primary-green);
+}
+.cursor {
+    display: inline-block;
+    margin-left: 5px;
+    width: 1px;
+    animation: blink 0.7s infinite;
+}
+
+@keyframes blink {
+    0%, 50%, 100% { opacity: 1; }
+    25%, 75% { opacity: 0; }
+}
+.hero-buttons {
+    margin-top: 20px; 
+
+}
+.hero-socials {
+  display: flex;
+  gap: 15px;
+  margin: 15px 0 25px;
+}
+
+.hero-socials a {
+  width: 40px;
+  height: 40px;
+  background: #061a01;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: #16a34a;
+  font-size: 1.2rem;
+  transition: 0.3s;
+}
+
+.hero-socials a:hover {
+  background: #16a34a;
+  color: #fff;
+  transform: translateY(-5px);
+  box-shadow: 0 0 15px rgba(22,163,74,0.6);
+}
+/*------------------------------------------------------------------------------------------*/
+/* Section */
+.section {
+  padding: 80px 15px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.section-title {
+  font-family: 'Luciole', sans-serif;
+  font-weight: 700;
+  font-size: 2rem;
+  margin-bottom: 30px;
+  text-align: center;
+}
+.section-title::before {
+  content: "";
+  display: block;
+  width: 50px;
+  height: 4px;
+  background-color: var(--primary-green);
+  margin: 0 auto 10px auto;
+}
+
+/*------------------------------------------------------------------------------------------*/
+/* webinar section */
+/* WEBINARS LIST SECTION */
+.webinars-list-section {
+padding: 80px 0;
+background: radial-gradient(circle top left, rgba(48, 105, 1, 0.918), transparent 80px);
+}
+
+.webinars-list-section .section-title {
+  font-size: 2rem;
+}
+
+.section-subtitle {
+  text-align: center;
+  font-size: 1.1rem;
+  color: #9ca3af;
+  margin-bottom: 50px;
+}
+
+/* LIST */
+.webinar-list {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* INDIVIDUAL ITEM */
+.webinar-item {
+  background: #061a01;
+  border-left: 4px solid #16a34a;
+  border-radius: 10px;
+  padding: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.webinar-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(22, 163, 74, 0.3);
+}
+
+/* CONTENT */
+.webinar-content h3 {
+  font-size: 1.25rem;
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.webinar-content p {
+  font-size: 0.9rem;
+  color: #d1d5db;
+}
+
+/* TAGS */
+.tags {
+  margin-top: 10px;
+}
+
+.tags span {
+  display: inline-block;
+  background: #16a34a;
+  color: #fff;
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-size: 12px;
+  margin-right: 5px;
+}
+
+/*------------------------------------------------------------------------------------------*/
+/* CERTIFICATE SECTION */
+.certificate-section {
+  padding: 100px 0;
+  color: #fff;
+  font-family: 'Bebas Neue', sans-serif;
+  text-align: center;
+}
+
+/* Titles */
+.certificate-section .section-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #fff; 
+  margin-bottom: 10px;
+}
+
+.certificate-section .section-subtitle {
+  font-size: 1.2rem;
+  color: #9ca3af;
+  margin-bottom: 50px;
+}
+
+/* Certificate Grid */
+.cert-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); 
+  gap: 30px;
+  justify-items: center;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .cert-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .cert-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Certificate Card */
+.cert-card {
+  background: #061a01; 
+  border-radius: 15px;
+  padding: 20px;
+  text-align: center;
+  width: 100%;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.cert-card:hover {
+  transform: translateY(-8px) scale(1.05);
+  box-shadow: 0 0 25px rgba(22, 163, 74, 0.6); 
+}
+
+/* Certificate Image */
+.cert-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+/* Certificate Info */
+.cert-card h5 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #ffffff; 
+}
+
+.cert-card p {
+  font-size: 0.9rem;
+  color: #d1d5db; 
+  margin-bottom: 10px;
+}
+
+.cert-date {
+  font-size: 0.8rem;
+  color: #9ca3af;
+}
+.cert-card img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(22, 163, 74, 0.6);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/*------------------------------------------------------------------------------------------*/
+/* PROJECTS SECTION */
+.projects-section {
+  padding: 100px 0; 
+}
+
+/* TITLE */
+.section-title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #fff;
+}
+
+/* GRID LAYOUT */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+/* PROJECT CARD */
+.project-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+/* IMAGE */
+.project-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  transition: 0.5s ease;
+}
+
+/* OVERLAY */
+.project-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 32, 4, 0.85);
+  backdrop-filter: blur(10px);
+  color: #fff;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  opacity: 0;
+  transition: 0.4s ease;
+  text-align: center;
+  padding: 20px;
+}
+
+/* HOVER EFFECT */
+.project-card:hover img {
+  transform: scale(1.1);
+}
+
+.project-card:hover .project-overlay {
+  opacity: 1;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 25px rgba(34, 197, 94, 0.4);
+}
+.section-subtitle {
+  text-align: center;
+  font-size: 1.2rem;       
+  color: #9ca3af;          
+  margin-bottom: 40px;     
+}
+/* TAGS */
+.tags {
+  margin: 10px 0;
+}
+
+.tags span {
+  background: #16a34a;
+  padding: 5px 10px;
+  border-radius: 10px;
+  margin: 3px;
+  font-size: 12px;
+}
+
+/* OPTIONAL BUTTONS */
+.buttons a {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 8px 18px;
+  border: 1px solid #16a34a;
+  border-radius: 20px;
+  color: #16a34a;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.buttons a:hover {
+  background: #16a34a;
+  color: #000;
+}
+
+/*------------------------------------------------------------------------------------------*/
+
+/* ABOUT SECTION */
+.about-section {
+  padding: 100px 0; 
+}
+
+.about-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+/* LEFT: TEXT */
+.about-text {
+  flex: 1 1 400px;
+}
+
+.section-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #16a34a; 
+  margin-bottom: 20px;
+}
+
+.about-text p {
+  font-size: 1rem;
+  text-align:justify;
+  line-height: 1.6;
+  margin-bottom: 15px;
+  color: #d1d5db; 
+}
+
+.btn-hire {
+  display: inline-block;
+  padding: 10px 25px;
+  background-color: #16a34a;
+  color: #fff;
+  font-weight: 600;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.btn-hire:hover {
+  background-color: #10b981;
+}
+
+/* RIGHT: STATS CARDS */
+.about-stats {
+  display: flex;
+  flex: 1 1 350px;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.about-stats .card {
+  background: #061a01; 
+  border-radius: 15px;
+  padding: 25px 20px;
+  text-align: center;
+  width: 150px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.about-stats .card:hover {
+  transform: translateY(-8px) scale(1.05);
+  box-shadow: 0 0 25px rgba(22, 163, 74, 0.6);
+}
+
+.about-stats .icon i {
+  font-size: 2.5rem;
+  color: #16a34a;
+  margin-bottom: 10px;
+}
+
+.about-stats .number {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 5px;
+  color: #fff;
+}
+
+.about-stats .label {
+  font-size: 0.9rem;
+  color: #9ca3af;
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+  .about-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .about-text, .about-stats {
+    flex: 1 1 100%;
+  }
+}
+/*------------------------------------------------------------------------------------------*/
+
+/* TECH STACK SECTION */
+.tech-section {
+  padding: 100px 0; 
+}
+
+/* Titles */
+.section-title {
+  font-size: 2rem; 
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.section-subtitle {
+  color: #9ca3af;
+  font-size: 1.2rem;
+  margin-bottom: 50px;
+}
+
+/* TECH GRID - 3 CARDS PER ROW */
+.tech-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 40px;
+  justify-items: center;
+}
+
+@media (max-width: 992px) {
+  .tech-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .tech-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* TECH CARD */
+.tech-card {
+  background: transparent;          
+  border: 2px solid #ffffff;        
+  border-radius: 15px;
+  padding: 35px 25px;
+  width: 100%;
+  text-align: center;              
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;            
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+/* HOVER EFFECT */
+.tech-card:hover {
+  background: #ffffff;            
+  transform: translateY(-8px) scale(1.05);
+  box-shadow: 0 0 20px rgba(255,255,255,0.3);
+}
+
+/* ICON */
+.tech-card i {
+  font-size: 3rem;
+  color: #ffffff;                   
+  margin-bottom: 10px;
+  transition: color 0.3s ease;
+}
+
+/* TxT */
+.tech-card p {
+  color: #ffffff;
+  font-weight: 600;
+  margin: 0;
+  transition: color 0.3s ease;
+}
+
+.tech-card:hover i,
+.tech-card:hover p {
+  color: #16a34a; 
+}
+
+/*------------------------------------------------------------------------------------------*/
+
+/* Organization Section*/
+.organization-section {
+  padding: 80px 0;
+  color: #fff;
+  text-align: center;
+}
+
+.organization-section .section-title {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.organization-section .section-subtitle {
+  font-size: 1.1rem;
+  margin-bottom: 50px;
+  color: #ccc;
+}
+
+/* Grid */
+.org-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px; 
+  justify-content: center; 
+}
+
+.org-card {
+  background: transparent; 
+  border: 2px solid #069601; 
+  padding: 30px 20px;
+  border-radius: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+  width: auto;
+}
+
+.org-card:hover {
+  transform: translateY(-5px);
+  border-color: #0e9e01; 
+  box-shadow: 0 8px 20px rgba(23, 139, 0, 0.3); 
+}
+
+.org-icon {
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #061a01; 
+  border-radius: 50%;
+  font-size: 2rem;
+  color: #fff;
+}
+.org-card h5 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.org-card .org-subtitle {
+  font-size: 0.95rem;
+  color: #ccc;
+}
+@media (max-width: 600px) {
+  .org-grid {
+    grid-template-columns: 1fr;
+  }
+}
+/*------------------------------------------------------------------------------------------*/
+/* CONTACT SECTION */
+.contact-section { 
+  padding: 120px 0; 
+  color: #fff; 
+  font-family: 'Tahoma', sans-serif; 
+} 
+/* HEADER */ 
+.contact-header { 
+  text-align: center; 
+  margin-bottom: 50px; 
+} 
+.contact-header h2 { 
+  font-size: 2rem; 
+  font-weight: 700; 
+  color: #fff;  
+  margin-bottom: 20px; 
+} 
+.contact-header p { 
+  color: #d1d1d1; 
+}
+.contact-section { 
+  padding: 120px 0; 
+  color: #fff; 
+  font-family: 'Tahoma', sans-serif; 
+}
+
+/* CONTAINER */
+.contact-container {
+  display: flex;
+  gap: 60px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* LEFT INFO */
+.contact-info {
+  flex: 1 1 350px;
+}
+
+.info-item {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+  background: #061a01;
+  padding: 15px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.info-item:hover {
+  transform: translateX(8px);
+  box-shadow: 0 0 15px rgba(22,163,74,0.4);
+}
+
+.info-icon {
+  width: 45px;
+  height: 45px;
+  background: #061a01; 
+  border-radius: 50%;  
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.info-icon i {
+  color: #16a34a;   
+  font-size: 1.2rem;
+}
+
+.info-text h4 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.info-text p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #d1d5db;
+}
+
+/* FORM */
+.contact-form {
+  text-align: center;
+  flex: 1 1 400px;
+  background: #061a01;
+  padding: 25px;
+  border-radius: 15px;
+}
+
+.contact-form h3 {
+  margin-bottom: 20px;
+  color: #0f7e00;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 8px;
+  background: #031100;
+  color: #fff;
+  outline: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  box-shadow: 0 0 10px rgba(22,163,74,0.5);
+}
+
+/* BUTTON */
+.contact-form button {
+  width: 100%;
+  padding: 12px;
+  background: #000000;
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.contact-form button:hover {
+  background: #36bd01;
+}
+.contact-container {
+  display: flex;
+  gap: 60px;
+  flex-wrap: wrap;
+  justify-content: center;
+
+  max-width: 1100px;   
+  margin: 0 auto;      
+  padding: 0 20px;     
+}
+/*------------------------------------------------------------------------------------------*/
+/*Footer Section*/
+.footer {
+  background-color: #000000; 
+  padding: 20px 0;
+}
+.footer-container {
+  max-width: 1100px;   
+  margin: 0 auto;      
+  padding: 0 20px;     
+  
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+.footer-section {
+  flex: 1 1 250px;
+}
+.footer-section {
+  flex: 1 1 250px;
+}
+.footer-container {
+  text-align: center;
+  justify-content: center;
+}
+
+.footer-section {
+  align-items: center;
+}
+.footer-bottom {
+  text-align: center;
+  margin-top: 20px;
+}
+</style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+       <div class="container text-center">
+           <a class="navbar-brand" href="#"><img src="JAC logo.png" alt="JAC Logo" height="40"></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto text-center">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#tech-stack">Tech Stacks</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#webinars">Webinars</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#organization">Organization</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+<!-- Home Section -->
+    <header id="home" class="hero-section container">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-7">
+                    <p class="mb-1 fs-4">Hi, I am</p>
+                    <h1 class="mb-2 fw-bold hero-name">JOMARIE CABRAL</h1>
+                    <h3>Aspiring <span id="changing-text"></span><span class="cursor">|</span></h3>                    
+                    <p class="mb-1 fs-6">Turning concepts into meaningful projects with a creative touch, I combine design and technology to bring ideas to life.</p>
+                    
+                    <!-- SOCIAL MEDIA -->
+                        <div class="hero-socials">
+                            <a href="https://www.facebook.com/cbrl.jhmry/" target="_blank">
+                                <i class="bi bi-facebook"></i>
+                            </a>
+                            <a href="https://github.com/jmrnctcbrl1997" target="_blank">
+                                <i class="bi bi-github"></i>
+                            </a>
+                            <a href="https://www.linkedin.com/in/cbrl-jmr-mcmxcvii/" target="_blank">
+                                <i class="bi bi-linkedin"></i>
+                            </a>
+                        </div>
+                    
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-outline-custom btn-hire">Hire Me</a>
+                        <a href="#projects" class="btn btn-outline-custom btn-hire">View Projects</a>
+                    </div>
+                </div>
+                <div class="col-lg-5 mt-5 text-right">
+                    <div class="position-right d-inline-block">
+                        <img src="jhmry.png" alt="Jomarie" style="height: 600px;">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+<!-- About Section -->
+<section class="about-section" id="about">
+  <div class="container about-container">
+
+    <!-- Left Column: About Text -->
+    <div class="about-text">
+      <h2 class="section-title">About Me</h2>
+      <p>I’am BSIT student and passionate dreamer with a strong desire to learn, create, and share my talents. I believe that knowledge and creativity have the power to transform ideas into meaningful projects that inspire and connect with people.
+        I enjoy exploring new tools, techniques, and creative processes to expand my skills and express my ideas in unique ways. Whether through graphic design or digital projects, I am always motivated to learn and bring my ideas to life.</p>
+      <p>My goal is to continue growing as a creative individual, sharing my talents, and making a positive impact on my community. I believe that with creativity, dedication, and heart, even small projects can make a meaningful difference.</p>
+      <a href="#contact" class="btn btn-hire">Let's Work Together</a>
+    </div>
+
+    <!-- Right Column: Stats Cards -->
+    <div class="about-stats">
+      <div class="card">
+        <div class="icon"><i class="bi bi-folder-check"></i></div>
+        <div class="number">3+</div>
+        <div class="label">Projects Completed</div>
+      </div>
+      <div class="card">
+        <div class="icon"><i class="bi bi-people"></i></div>
+        <div class="number">1+</div>
+        <div class="label">Clients</div>
+      </div>
+      <div class="card">
+        <div class="icon"><i class="bi bi-award"></i></div>
+        <div class="number">2+</div>
+        <div class="label">Certificates</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+ <!-- Tech Stack Section -->
+<section class="tech-section" id="tech-stack">
+  <div class="container">
+    <h2 class="section-title">Tech Stacks</h2>
+    <p class="section-subtitle">Building blocks of my digital creations.</p>
+
+    <div class="tech-grid">
+
+      <!-- Figma -->
+      <div class="tech-card">
+        <i class="bi bi-cursor"></i>
+        <p>Figma</p>
+      </div>
+
+      <!-- Canva -->
+      <div class="tech-card">
+        <i class="bi bi-palette"></i>
+        <p>Canva</p>
+      </div>
+
+      <!-- HTML -->
+      <div class="tech-card">
+        <i class="bi bi-filetype-html"></i>
+        <p>HTML</p>
+      </div>
+
+      <!-- CSS -->
+      <div class="tech-card">
+        <i class="bi bi-filetype-css"></i>
+        <p>CSS</p>
+      </div>
+
+      <!-- GitHub -->
+      <div class="tech-card">
+        <i class="bi bi-github"></i>
+        <p>GitHub</p>
+      </div>
+
+      <!-- Visual Studio -->
+      <div class="tech-card">
+        <i class="bi bi-code-square"></i>
+        <p>Visual Studio</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+     <!-- Projects Section -->
+<section id="projects" class="projects-section">
+  <div class="container">
+      <h2 class="section-title">Projects</h2>
+        <p class="section-subtitle text-light">A showcase of ideas turned into reality.</p>    
+        <div class="projects-grid">
+
+      <!-- Project 1 -->
+      <div class="project-card">
+        <img src="LGBTQIA+ SAN MIGUEL logo.png">
+        <div class="project-overlay">
+          <h3>LGBTQIA+ Logo</h3>
+          <p>The official logo of LGBTQIA+ Brgy. San Miguel represents love, faith, and Pride within the Organization of LGBTQIA+ Hagonoy Inc.</p>
+          <div class="tags">
+            <span>Canva</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="project-card">
+        <img src="F10 Play.png">
+        <div class="project-overlay">
+          <h3>F10 Playlist</h3>
+          <p>A system designed to optimize playlist management through organized data handling and user-friendly interface.</p>
+          <div class="tags">
+            <span>Canva</span>
+            <span>Java</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="project-card">
+        <img src="BB logo.png">
+        <div class="project-overlay">
+          <h3>Babybond System</h3>
+          <p>Enhancing patient information systems in ultrasound clinics.</p>
+          <div class="tags">
+            <span>Canva</span>
+            <span>Database</span>
+            <span>C#</span>
+          </div>
+        </div>
+      </div>
+
+
+    </div>
+  </div>
+</section>
+
+ <!-- Webinar Section -->
+  <section id="webinars" class="webinars-list-section">
+  <div class="container">
+    <h2 class="section-title">Webinars</h2>
+    <p class="section-subtitle">Sharing knowledge, gaining insight, making connections.</p>
+
+    <div class="webinar-list">
+
+      <!-- Webinar 1 -->
+      <div class="webinar-item">
+        <div class="webinar-content">
+          <h3>Freshman Orientation with Syntax Organization</h3>
+          <p>Freshman orientation at STI Malolos College with the BSIT Syntax Org, was formally introduced to new students. 
+            This event marked an important opportunity for the organization to welcome and engage incoming freshmen, 
+            fostering a sense of community and involvement from the very start of their academic journey.</p>
+          <div class="tags">
+            <span>2023</span>
+            <span>200+ Participants</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Webinar 2 -->
+      <div class="webinar-item">
+        <div class="webinar-content">
+          <h3>SYNTAX Endgame — The Second IT Congress: Gaming Towards Excellence</h3>
+          <p>Six of the biggest IT communities in the Philippines gathered to talk about the gaming industry in IT and leadership.</p>
+          <div class="tags">
+            <span>April 2024</span>
+            <span>400+ Participants</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Webinar 3 -->
+      <div class="webinar-item">
+        <div class="webinar-content">
+          <h3>Bridging Knowledge: Exploring Digital Divide, Cybersercurity and OS Trends, professionalism in the IT Industry, and Programming</h3>
+          <p>Valuable insights and in-dept understanding of various critical topics in the field of Information Technology.</p>
+          <div class="tags">
+            <span>December 2024</span>
+            <span>400+ Participants</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Certificate Section -->
+<section class="certificate-section" id="certificates">
+  <div class="container">
+    <h2 class="section-title">Certificates</h2>
+    <p class="section-subtitle">Earned. Learned. Mastered.</p>
+
+    <div class="cert-grid">
+
+      <!-- Certificate 1 -->
+      <div class="cert-card">
+            <a href="Web Cert..jpg" target="_blank">
+              <img src="Web Cert..jpg" alt="Certificate 1">
+            </a>
+        <h5>Bridging Knowledge: Exploring Digital Divide, Cybersercurity and OS Trends, professionalism in the IT Industry, and Programming</h5>
+        <p>Valuable insights and in-dept understanding of various critical topics in the field of Information Technology.</p>
+        <span class="cert-date">December 2024</span>
+      </div>
+
+      <!-- Certificate 2 -->
+      <div class="cert-card">
+            <a href="SAP HANA Cert.png" target="_blank">
+              <img src="SAP HANA Cert.png" alt="Certificate 2">
+            </a>
+        <h5>S/4 HANA Modules</h5>
+        <p>Completing the Systems Integration and Architecture course.</p>
+        <span class="cert-date">February 2026</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Organization Section -->
+<section id="organization" class="organization-section">
+  <div class="container">
+    
+    <h2 class="section-title">Organizations</h2>
+    <p class="section-subtitle">Collaborating, learning, and growing with amazing communities</p>
+
+    <div class="org-grid">
+
+      <!-- ORG 1 -->
+      <div class="org-card">
+        <div class="org-icon">
+          <i class="bi bi-people-fill"></i>
+        </div>
+        <h5>Society of Youth for the Next Technological Advancement and Excellence</h5>
+        <p class="org-subtitle">SYNTAX Organization</p>
+      </div>
+
+      <!-- ORG 2 -->
+      <div class="org-card">
+        <div class="org-icon">
+          <i class="bi bi-people-fill"></i>
+        </div>
+        <h5>Blaze Organization</h5>
+        <p class="org-subtitle">The New beginning</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+  <!-- CONTACT SECTION -->
+<section id="contact" class="contact-section">
+  <div class="contact-header">
+    <h2>Contact Me</h2>
+    <p>Your Next Creative Partner Is Just a Message Away</p>
+  </div>
+
+  <div class="contact-container">
+
+    <!-- LEFT: INFO -->
+    <div class="contact-info">
+
+      <div class="info-item">
+        <div class="info-icon"><i class="bi bi-geo-alt-fill"></i></div>
+        <div class="info-text">
+          <h4>Address</h4>
+          <p>San Miguel,<br>Hagonoy Bulacan, 3002</p>
+        </div>
+      </div>
+
+      <div class="info-item">
+        <div class="info-icon"><i class="bi bi-telephone-fill"></i></div>
+        <div class="info-text">
+          <h4>Contact Number</h4>
+          <p>+63 955 6332 985</p>
+        </div>
+      </div>
+
+      <div class="info-item">
+        <div class="info-icon"><i class="bi bi-envelope-fill"></i></div>
+        <div class="info-text">
+          <h4>Email</h4>
+          <p>jomarie.cabral1997@gmail.com</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- RIGHT: FORM -->
+    <div class="contact-form">
+      <h3>Send Message</h3>
+      <form onsubmit="showAlert(event)">
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email" required>
+        <textarea placeholder="Type your Message..." required></textarea>
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-container">
+
+  <!-- BOTTOM -->
+  <div class="footer-bottom">
+    <p>© 2026 Jomarie Cabral | Let's turn your imagination into reality</p>
+  </div>
+</footer>
+
+<script>
+function showAlert(event) {
+    event.preventDefault(); // prevent page reload
+    alert("Your message has been sent!");
+}
+</script>
+
+<script>
+const texts = [
+  "Graphic Designer",
+  "UI/UX Designer",
+];
+
+let i = 0;
+let j = 0;
+let currentText = "";
+let isDeleting = false;
+
+const el = document.getElementById("changing-text");
+
+function typeEffect() {
+  currentText = texts[i];
+
+  if (isDeleting) {
+    j--;
+  } else {
+    j++;
+  }
+
+  el.textContent = currentText.substring(0, j);
+
+  let speed = isDeleting ? 50 : 100;
+
+  // kapag tapos na mag type
+  if (!isDeleting && j === currentText.length) {
+    speed = 1200; // pause
+    isDeleting = true;
+  }
+
+  // kapag tapos na mag delete
+  else if (isDeleting && j === 0) {
+    isDeleting = false;
+    i = (i + 1) % texts.length;
+    speed = 300;
+  }
+
+  setTimeout(typeEffect, speed);
+}
+
+typeEffect();
+</script>
+
+</body>
+</html>
